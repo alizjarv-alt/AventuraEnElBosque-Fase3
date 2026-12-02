@@ -1,89 +1,80 @@
 # Aventura en el Bosque
 
-## 1. Descripción del proyecto
+## Project overview
 
-Aventura en el Bosque es un videojuego de plataformas 2D desarrollado como proyecto académico para la Fase 3 del curso Programación para Videojuegos de la Universidad Nacional Abierta y a Distancia (UNAD).
+**Aventura en el Bosque** is a 2D platform and exploration game developed in Unity for the Video Game Programming course at the Universidad Nacional Abierta y a Distancia (UNAD). Leo explores a forest, overcomes platforming challenges, and collects litter while searching for his lost backpack. The project uses gameplay to encourage care for natural spaces and respect for wildlife.
 
-El juego presenta a Leo, un personaje que explora un bosque para encontrar su mochila perdida. Durante el recorrido, el jugador podrá superar obstáculos, saltar entre plataformas, recoger residuos y contribuir a la recuperación de algunas zonas naturales.
+## Gameplay and controls
 
-El proyecto busca integrar mecánicas de juego, elementos artísticos y sonoros, y criterios de accesibilidad para ofrecer una experiencia comprensible y entretenida.
+The opening dialogue describes these keyboard controls:
 
-## 2. Objetivo del videojuego
+| Key | Action |
+| --- | --- |
+| A / D | Move left / right |
+| Space | Jump |
+| S | Crouch |
+| K | Melee attack |
+| O | Shoot |
 
-El objetivo principal es explorar el bosque y recuperar la mochila de Leo. Las acciones de cuidado ambiental son opcionales y ofrecen recompensas, sin impedir que el jugador complete el objetivo principal.
+Controls and actions can vary by scene and game state. Confirm them in the Unity build before publishing.
 
-## 3. Mecánicas previstas
+## Project setup
 
-- Movimiento del personaje: caminar y correr.
-- Salto para superar obstáculos y plataformas.
-- Exploración del escenario.
-- Recolección opcional de residuos.
-- Interacción con zonas naturales para contribuir a su recuperación.
-- Sistema de puntos y un indicador de cuidado ambiental.
-- HUD con información relevante para el jugador.
+- **Unity Editor:** 2022.3.62f2
+- **Render pipeline:** Built-In Render Pipeline
+- **Version control:** Git and GitHub
 
-Estas mecánicas se incorporarán y verificarán durante el desarrollo.
+### Open the project
 
-## 4. Herramientas de desarrollo
+1. Install Unity Hub and Unity Editor 2022.3.62f2.
+2. Clone or download this repository.
+3. In Unity Hub, choose **Add** or **Open** and select the repository root folder (the folder containing Assets, Packages, and ProjectSettings).
+4. Open the project and allow Unity to import its assets.
+5. The build settings list the game's start scene and level scenes. Open Assets/2DGamekit/Scenes/Start.unity to begin from the start screen, or open a listed level scene for direct gameplay testing.
 
-- Unity Editor 2022.3.62f2.
-- Plantilla 2D (Built-In Render Pipeline).
-- Git y GitHub Desktop para el control de versiones.
-- GitHub para alojar el repositorio y compartir los avances.
+## Repository structure
 
-## 5. Accesibilidad
+- Assets/2DGamekit/ — Unity 2D Game Kit content, scenes, scripts, and supporting assets used by the project.
+- Assets/AventuraEnElBosque/ — project-specific character assets, scenes, prefabs, mechanics, and documentation.
+- Packages/ — Unity package manifest and lock file.
+- ProjectSettings/ — Unity project configuration.
 
-Durante el desarrollo se tendrán en cuenta criterios de accesibilidad, entre ellos:
+## Implemented project elements
 
-- Contraste adecuado entre los elementos visuales.
-- Textos legibles e instrucciones claras.
-- Información importante comunicada mediante señales visuales y, cuando corresponda, sonoras.
-- Alternativas visuales para las señales de audio relevantes.
-- Revisión de criterios aplicables de WCAG 2.2 y principios de Diseño Universal para el Aprendizaje (DUA).
+- The player prefab and animation controller use the male character Leo.
+- Zone 1 contains a forest-cleanup mechanic. The project includes ForestCleanupCollectible, ForestCareProgress, and ForestCleanupSceneInstaller.
+- The cleanup mechanic detects the player through a 2D trigger, prevents duplicate collection, updates progress, and can provide dialogue and sound feedback.
+- The project includes a forest-care HUD. Its visibility and progress updates must be confirmed in the final Unity Play-mode review.
+- The player uses Unity 2D movement, animation, health, and respawn systems from the project setup.
 
-La implementación y verificación de estas medidas se documentará durante el proyecto.
+## Current delivery status
 
-## 6. Estructura del repositorio
+The repository is an evolving academic prototype. Do not treat the following as complete until the team records and checks the evidence in the final build:
 
-- `Assets/`: escenas, scripts y recursos del videojuego.
-- `Packages/`: configuración de paquetes de Unity.
-- `ProjectSettings/`: configuración del proyecto.
-- `.gitignore`: reglas para excluir archivos temporales y específicos del entorno local.
+- Victory, defeat, level-completion, and restart behavior.
+- Visibility and one-time updates of the forest-care HUD.
+- Accessibility checks and a WAVE or axe report for the public game page.
+- Play tests with at least three consented target players and documented improvements.
+- Public game build, packaged executable, final video, e-portfolio, and the final Git tag v2.0.
 
-## 7. Requisitos para abrir el proyecto
+The AI usage record is in Assets/AventuraEnElBosque/Documentation/AI-Usage-Declaration.md.
 
-1. Instalar Unity Hub.
-2. Instalar o utilizar una versión compatible de Unity Editor. El proyecto se creó con Unity 2022.3.62f2.
-3. Clonar o descargar este repositorio.
-4. Abrir Unity Hub y seleccionar **Add** o **Open** para localizar la carpeta del proyecto.
-5. Abrir el proyecto y esperar a que Unity importe los recursos.
+## Team
 
-## 8. Estado actual del desarrollo
+Team 213027_13:
 
-- [x] Creación del proyecto 2D en Unity.
-- [x] Creación y publicación del repositorio público en GitHub.
-- [x] Incorporación de los archivos iniciales de Unity al repositorio.
-- [ ] Desarrollo y prueba de las mecánicas principales.
-- [ ] Creación e integración de los elementos artísticos y las animaciones.
-- [ ] Integración de música y efectos sonoros.
-- [ ] Implementación y verificación de medidas de accesibilidad.
-- [ ] Sesión crítica de diseño y registro de mejoras.
-- [ ] Elaboración de la documentación técnica y del video demostrativo.
+- Allison Michelle Rodríguez Valencia
+- Brenda Melissa Rojas Vidal
+- Dorany Álvarez Nuñez
+- Nicolas David Dussan Quiroga
+- Paula Andrea Zambrano Meneses
 
-## 9. Equipo de trabajo
+## Language and collaboration
 
-Proyecto grupal de la Fase 3 de Programación para Videojuegos de la UNAD.
+Source code, identifiers, comments, developer documentation, and new commit messages should be written in English, as required by the course guide. Player-facing dialogue may remain in Spanish when it serves the intended audience. Literal AI prompts are preserved in the language in which they were originally submitted.
 
-Los nombres de los integrantes y sus responsabilidades se añadirán de acuerdo con la distribución acordada por el equipo.
+Use focused commits that describe the change in English. Do not rewrite shared commit history.
 
-## 10. Control de versiones
+## License
 
-El proyecto utiliza Git y GitHub para registrar los avances mediante commits. Los integrantes deberán identificar sus contribuciones y mantener organizada la versión compartida del proyecto.
-
-## 11. Uso de herramientas de inteligencia artificial
-
-Si se utilizan herramientas de inteligencia artificial para generar imágenes, texturas, conceptos visuales o sonoros, se documentarán las herramientas y versiones utilizadas, los prompts originales, los resultados generados y las modificaciones manuales realizadas.
-
-## 12. Licencia
-
-Proyecto académico desarrollado con fines educativos. No se ha definido una licencia de distribución para el proyecto.
+This is an academic project. No distribution license has been selected.
