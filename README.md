@@ -34,7 +34,7 @@ Controls and actions can vary by scene and game state. Confirm them in the Unity
 
 ## Repository structure
 
-- Assets/2DGamekit/ — Unity 2D Game Kit content, scenes, scripts, and supporting assets used by the project.
+- Assets/2DGamekit/ — third-party Unity 2D Game Kit template and framework assets used as project dependencies; original names are retained to preserve attribution and Unity references.
 - Assets/AventuraEnElBosque/ — project-specific character assets, scenes, prefabs, mechanics, and documentation.
 - Packages/ — Unity package manifest and lock file.
 - ProjectSettings/ — Unity project configuration.
