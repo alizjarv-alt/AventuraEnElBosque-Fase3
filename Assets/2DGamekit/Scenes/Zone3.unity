@@ -84114,7 +84114,7 @@ MonoBehaviour:
   layers:
     serializedVersion: 2
     m_Bits: 8192
-  disableOnEnter: 0
+  disableOnEnter: 1
   collider: {fileID: 2905959386}
   clip: {fileID: 0}
   dataSettings:
