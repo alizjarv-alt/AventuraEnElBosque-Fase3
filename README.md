@@ -44,6 +44,7 @@ Controls and actions can vary by scene and game state. Confirm them in the Unity
 ## Implemented project elements
 
 - The player prefab and animation controller use the male character Leo.
+- The loading screen shows a lost explorer's backpack to reinforce the search objective.
 - Zone 1 contains a forest-cleanup mechanic. The project includes ForestCleanupCollectible, ForestCareProgress, and ForestCleanupSceneInstaller.
 - The cleanup mechanic detects the player through a 2D trigger, prevents duplicate collection, updates progress, and can provide dialogue and sound feedback.
 - The project includes a forest-care HUD. Its visibility and progress updates must be confirmed in the final Unity Play-mode review.
