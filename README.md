@@ -6,6 +6,8 @@
 
 ## Gameplay and controls
 
+The playable route contains three unique zones: Zone1, Zone2, and Zone3. Zone4 is retained as an unused source scene and is excluded from the build; the exits from Zone2 to Zone4 and Zone5 are disabled.
+
 The opening dialogue describes these keyboard controls:
 
 | Key | Action |
