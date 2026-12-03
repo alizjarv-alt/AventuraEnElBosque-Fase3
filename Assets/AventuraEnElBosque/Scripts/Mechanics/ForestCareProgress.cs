@@ -51,7 +51,7 @@ namespace Gamekit2D
 
             GameObject panelObject = CreateUiObject("Panel", canvasObject.transform);
             RectTransform panelRect = panelObject.GetComponent<RectTransform>();
-            SetTopLeft(panelRect, new Vector2(24f, -24f), new Vector2(440f, 120f));
+            SetTopLeft(panelRect, new Vector2(24f, -155f), new Vector2(440f, 120f));
             panelObject.AddComponent<Image>().color = new Color(0.025f, 0.055f, 0.045f, 0.94f);
 
             GameObject labelObject = CreateUiObject("Progress Label", panelObject.transform);
