@@ -49,7 +49,7 @@ namespace Gamekit2D
             transform.localPosition = position;
 
             Vector3 scale = baseScale;
-            scale.x = Mathf.Abs(baseScale.x) * (facingLeft ? -1f : 1f);
+            scale.x = Mathf.Abs(baseScale.x) * (facingLeft ? 1f : -1f);
             transform.localScale = scale;
 
             float swing = grounded
