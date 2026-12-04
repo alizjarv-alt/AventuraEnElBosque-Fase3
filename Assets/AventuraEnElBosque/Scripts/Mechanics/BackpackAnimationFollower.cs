@@ -14,8 +14,11 @@ namespace Gamekit2D
 
         private PlayerCharacter player;
         private Animator playerAnimator;
+        private Transform backpackStraps;
         private Vector3 basePosition;
         private Vector3 baseScale;
+        private Vector3 baseStrapsPosition;
+        private Vector3 baseStrapsScale;
 
         private void Awake()
         {
@@ -23,8 +26,15 @@ namespace Gamekit2D
             if (player != null)
                 playerAnimator = player.GetComponent<Animator>();
 
+            backpackStraps = transform.Find("EquippedBackpackStraps");
             basePosition = transform.localPosition;
             baseScale = transform.localScale;
+
+            if (backpackStraps != null)
+            {
+                baseStrapsPosition = backpackStraps.localPosition;
+                baseStrapsScale = backpackStraps.localScale;
+            }
         }
 
         private void LateUpdate()
@@ -51,6 +61,17 @@ namespace Gamekit2D
             Vector3 scale = baseScale;
             scale.x = Mathf.Abs(baseScale.x) * (facingLeft ? 1f : -1f);
             transform.localScale = scale;
+
+            if (backpackStraps != null)
+            {
+                Vector3 strapsPosition = baseStrapsPosition;
+                strapsPosition.x = -position.x / scale.x;
+                backpackStraps.localPosition = strapsPosition;
+
+                Vector3 strapsScale = baseStrapsScale;
+                strapsScale.x = Mathf.Abs(baseStrapsScale.x) * (facingLeft ? 1f : -1f);
+                backpackStraps.localScale = strapsScale;
+            }
 
             float swing = grounded
                 ? Mathf.Sin(Time.time * 14f) * 2.5f * horizontalSpeed
