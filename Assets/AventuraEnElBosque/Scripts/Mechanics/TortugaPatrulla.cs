@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class TortugaPatrulla : MonoBehaviour
@@ -10,8 +9,8 @@ public class TortugaPatrulla : MonoBehaviour
 
     private Animator animator;
     private Vector3 posicionInicial;
+    private bool mirandoDerecha = false;
     private bool escondida = false;
-    private bool derecha = true;
 
     void Start()
     {
@@ -31,17 +30,22 @@ public class TortugaPatrulla : MonoBehaviour
             return;
         }
 
-        float limite = derecha
+        float limite = mirandoDerecha
             ? posicionInicial.x + distanciaRecorrido
             : posicionInicial.x - distanciaRecorrido;
 
-        transform.Translate(Vector3.right * (derecha ? 1 : -1) * velocidad * Time.deltaTime);
+        float direccion = mirandoDerecha ? 1f : -1f;
 
-        if ((derecha && transform.position.x >= limite) ||
-            (!derecha && transform.position.x <= limite))
+        transform.Translate(Vector3.right * direccion * velocidad * Time.deltaTime);
+
+        if ((mirandoDerecha && transform.position.x >= limite) ||
+            (!mirandoDerecha && transform.position.x <= limite))
         {
-            derecha = !derecha;
-            animator.SetTrigger(derecha ? "CaminarDerecha" : "CaminarIzquierda");
+            mirandoDerecha = !mirandoDerecha;
+
+            animator.SetTrigger(mirandoDerecha
+                ? "CaminarDerecha"
+                : "CaminarIzquierda");
         }
     }
 }

@@ -31039,9 +31039,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0010f2fbca9824247b4f7634179622e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidad: 2
-  distanciaRecorrido: 3
-  tiempoEspera: 3
+  speed: 2
+  patrolDistance: 3
+  waitDuration: 3
 --- !u!70 &1255108464
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -31085,7 +31085,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1255108459}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
