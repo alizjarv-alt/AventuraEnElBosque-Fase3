@@ -25497,7 +25497,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: Press E to Activate the portal!
+          m_StringArgument: "\xA1Presiona E para activar el portal!"
           m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 1475300398}
@@ -29748,6 +29748,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 114488631859498054, guid: 114c5f41fd4099445a42c1d9bd01f222,
+        type: 3}
+      propertyPath: m_text
+      value: "\xA1Hola! \xBFHay alguien m\xE1s por aqu\xED? Ser\xE1 mejor que siga
+        avanzando. Usa las teclas A y D para moverte a la izquierda y a la derecha,
+        la barra espaciadora para saltar y la tecla S para agacharte. \xA1Que comience
+        la aventura!"
+      objectReference: {fileID: 0}
     - target: {fileID: 224260303033278428, guid: 114c5f41fd4099445a42c1d9bd01f222,
         type: 3}
       propertyPath: m_Pivot.x

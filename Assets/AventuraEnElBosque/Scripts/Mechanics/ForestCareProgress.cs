@@ -115,7 +115,7 @@ namespace Gamekit2D
                 return;
 
             int percentage = Mathf.RoundToInt((float)collectedCount / totalRequired * 100f);
-            progressLabel.text = $"Forest care: {collectedCount}/{totalRequired} ({percentage}%)";
+            progressLabel.text = $"Cuidado del bosque: {collectedCount}/{totalRequired} ({percentage}%)";
             progressFill.fillAmount = Mathf.Clamp01((float)collectedCount / totalRequired);
         }
     }

@@ -45,7 +45,7 @@ namespace Gamekit2D
             if (dialogueController != null)
             {
                 dialogueController.gameObject.SetActive(true);
-                dialogueController.ActivateCanvasWithText("Waste collected! Thank you for taking care of the forest.");
+                dialogueController.ActivateCanvasWithText("¡Residuos recogidos! Gracias por cuidar el bosque.");
                 dialogueController.DeactivateCanvasWithDelay(3f);
             }
 
